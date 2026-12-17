@@ -7,7 +7,7 @@ import { Button } from '../components/Button';
 const screens = [
   { src: '/assets/ServiceApp/Bonzer/1.webp', alt: 'Bonzer app screen', depth: 14, className: 'left-0 top-14 w-[34%] -rotate-9', delay: '-2s', duration: '8s' },
   { src: '/assets/ServiceApp/Beline/1.webp', alt: 'Beline app screen', depth: 22, className: 'right-0 top-24 w-[34%] rotate-9', delay: '-4s', duration: '9s' },
-  { src: '/assets/ServiceApp/ServEaseHub/feature.jpg', alt: 'ServEaseHub app screen', depth: 34, className: 'left-1/2 top-0 z-10 w-[44%] -translate-x-1/2', delay: '0s', duration: '7s' },
+  { src: '/assets/ServiceApp/ServEaseHub/splash.jpg', alt: 'ServEaseHub app screen', depth: 34, className: 'left-1/2 top-0 z-10 w-[44%] -translate-x-1/2', delay: '0s', duration: '7s' },
 ];
 
 const Words = ({ text, start = 0, className = '' }) =>
